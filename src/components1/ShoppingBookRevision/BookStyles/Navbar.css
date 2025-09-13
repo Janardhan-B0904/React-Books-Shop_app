@@ -1,0 +1,14 @@
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background: aqua;
+    margin-top: 10px;
+    font-style: italic;
+    font-size: xx-large;
+    font-family: cursive;
+    color: blue;
+}
+nav p {
+    margin-top: -20px;color: red;
+}

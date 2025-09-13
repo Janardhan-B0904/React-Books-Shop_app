@@ -1,0 +1,24 @@
+
+*{
+  margin: 0;
+  padding: 0;
+
+}
+nav{
+  
+  width: 100%;
+  background-color:skyblue;
+  height: 70px;
+}
+.nav_box{
+  justify-content: space-between;
+  text-align: center;
+  color: blue;
+  
+}
+.cartsize{
+  position: absolute;
+    margin-top: -10px;
+    color: red;
+
+}

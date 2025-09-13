@@ -1,0 +1,24 @@
+.section{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    margin-top: 20px;
+    row-gap: 20px;
+    column-gap: 20px;
+}
+article{
+    align-items: center;
+}
+article:hover{
+    box-shadow: 10px 0px 10px 10px rgb(245, 243, 243);
+}
+button{
+    background-color: rgb(86, 94, 204);
+    color: lightgreen;
+    border: 1px solid white;
+    border-radius: 50px;
+}
+img{
+    width: 250px;
+    height: 250px;
+    align-items: centers;
+}
